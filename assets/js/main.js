@@ -76,6 +76,28 @@
   window.addEventListener('hashchange', catchUp);
   catchUp();
 
+  // ---------- Opening animation: on small screens the sun and skyline sit
+  // below the fold, so hold them until they are scrolled into view ----------
+  const sun = document.querySelector('.sunrise');
+  const city = document.querySelector('.hero .skyline');
+  if (sun && city && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const hold = (el, share, play) => {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.75) return;
+      el.classList.add('hold');
+      const seen = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting && e.boundingClientRect.top > 0) return;
+        seen.disconnect();
+        play(el);
+      }, { threshold: share });
+      seen.observe(el);
+    };
+    hold(sun, 0.3, el => el.classList.remove('hold'));
+    hold(city, 0.3, el => {
+      el.onload = () => el.classList.remove('hold');
+      el.src = 'assets/img/skyline-live.svg?play'; // fresh load restarts it
+    });
+  }
+
   // ---------- Life stage tabs (all panels show if scripts are off) ----------
   const tabs = [...document.querySelectorAll('.stage-tab')];
   const pick = tab => tabs.forEach(t => {
