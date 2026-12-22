@@ -430,9 +430,11 @@ a.method:hover { border-color: var(--teal); box-shadow: var(--shadow); }
 
 .hero { --sky: clamp(210px, 28vw, 540px); padding: 64px 0 min(calc(var(--sky) * .66), 300px); }
 .hero h1 { margin-top: 0; }
-.sunrise { position: relative; justify-self: center; width: min(400px, 78vw); padding: 38px; margin-bottom: -60px; }
+.sunrise { position: relative; justify-self: center; width: min(420px, 78vw); aspect-ratio: 1; margin-bottom: -60px; }
 .sunrise::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 34px rgba(255,217,90,.16), 0 0 0 76px rgba(255,217,90,.08); }
-.sunrise img { position: relative; width: 100%; border-radius: 50%; }
+/* Cut-out portrait: head rises above the sun, shoulders follow its lower curve */
+.sunrise .rise { position: absolute; inset: -20% 0 0; overflow: hidden; border-radius: 0 0 999px 999px; }
+.sunrise img { position: absolute; left: 50%; bottom: 0; width: 88%; height: auto; transform: translateX(-50%); }
 .sunrise .name-tag { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); width: max-content; max-width: 92vw; padding: 12px 22px; background: #fff; border-radius: 8px; text-align: center; box-shadow: var(--shadow-lg); }
 .sunrise .n { color: var(--ink); } .sunrise .r { color: var(--teal-dark); }
 
@@ -446,7 +448,7 @@ a.method:hover { border-color: var(--teal); box-shadow: var(--shadow); }
 .about-visual { padding: 0; }
 .about-visual .frame { background: linear-gradient(180deg, var(--sun) 0 58%, var(--teal) 58%); border-radius: var(--r-lg); }
 .about-visual .frame::before { background: url(../img/skyline.svg) no-repeat 78% 100% / auto 100%; opacity: .55; height: 62%; }
-.about-visual .frame img { width: 74%; }
+.about-visual .frame img { position: absolute; left: 50%; bottom: 0; width: 75%; height: auto; transform: translateX(-50%); border: 0; border-radius: 0; box-shadow: none; }
 
 /* Pillars as solid colour panels */
 #services { background: #fff; padding-top: 0; }
@@ -536,6 +538,8 @@ a.method:hover { border-color: var(--teal); box-shadow: var(--shadow); }
   .stage-tabs { display: grid; grid-template-columns: 1fr 1fr; }
   .stage-tab { padding: 12px 10px; font-size: 14px; }
   .hero-actions .btn { width: 100%; }
+  /* Keep the quote clear of Nevin's face */
+  .about-visual .quote-card { position: relative; left: auto; right: auto; bottom: auto; width: auto; max-width: none; margin: -56px 14px 0; }
 }
 
 /* ==========================================================
