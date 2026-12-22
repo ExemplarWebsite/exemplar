@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2">
 </head>
 <body>
 
@@ -64,41 +64,19 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="glow"></div>
-      <div class="grid-lines"></div>
+      <img class="skyline" src="assets/img/skyline.svg" alt="">
       <div class="container hero-grid">
         <div class="reveal">
-          <span class="eyebrow">No Family Left Behind</span>
           <h1 class="display">Take charge of your <span class="accent">financial future.</span></h1>
           <p class="lead">One stop for all your financial solutions: investment, insurance and retirement. We help families protect what matters, grow tax-efficiently and pass on a legacy, with a plan built around you.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="contact.html#form"><svg><use href="#i-calendar"/></svg>Book a Free Consultation</a>
-            <a class="btn btn-ghost" href="services.html">Explore Services <svg><use href="#i-arrow"/></svg></a>
-          </div>
-          <div class="hero-meta">
-            <div><div class="num">9+</div><div class="lbl">Carrier partners</div></div>
-            <div><div class="num">10</div><div class="lbl">Planning solutions</div></div>
-            <div><div class="num">$0</div><div class="lbl">Initial consultation</div></div>
+            <a class="btn btn-sun" href="contact.html#form"><svg><use href="#i-calendar"/></svg>Book a Free Consultation</a>
+            <a class="btn btn-line" href="services.html">Explore Services <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
-
-        <div class="portrait-card reveal d2">
-          <div class="portrait-frame">
-            <svg class="bars" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-              <rect x="20" y="210" width="70" height="90" fill="#1db7b7"/>
-              <rect x="115" y="150" width="70" height="150" fill="#1db7b7"/>
-              <rect x="210" y="80" width="70" height="220" fill="#1db7b7"/>
-              <polygon points="245,0 195,85 295,85" fill="#1db7b7"/>
-              <rect x="305" y="120" width="70" height="180" fill="#1db7b7"/>
-            </svg>
-            <div class="photo"><img src="assets/img/nevin.jpg" alt="Nevin Rupani, Licensed Financial Professional"></div>
-            <div class="name-tag">
-              <div class="n">Nevin Rupani</div>
-              <div class="r">Owner · Licensed Financial Professional</div>
-            </div>
-          </div>
-          <div class="float-chip chip-a"><div class="ic"><svg><use href="#i-shield"/></svg></div><div><b>Protect</b><span>Life &amp; living benefits</span></div></div>
-          <div class="float-chip chip-b"><div class="ic"><svg><use href="#i-trend"/></svg></div><div><b>Grow tax-free</b><span>Retirement strategies</span></div></div>
+        <div class="sunrise reveal d1">
+          <img src="assets/img/nevin.jpg" alt="Nevin Rupani, Licensed Financial Professional">
+          <div class="name-tag"><div class="n">Nevin Rupani</div><div class="r">Owner, Licensed Financial Professional</div></div>
         </div>
       </div>
     </section>
@@ -125,14 +103,13 @@
     <section class="block">
       <div class="container split">
         <div class="about-visual reveal">
-          <div class="frame"><img src="assets/img/nevin.jpg" alt="Portrait of Nevin Rupani"></div>
+          <div class="frame"><img src="assets/img/nevin-event.jpg" alt="Nevin Rupani at a community event"></div>
           <div class="quote-card">
             <p>“Every family deserves a plan, and no family should be left behind.”</p>
             <span>Nevin Rupani</span>
           </div>
         </div>
         <div class="reveal d1">
-          <span class="eyebrow">Meet your advisor</span>
           <h2 class="h2" style="margin:16px 0 20px">Meet <span class="accent">Nevin Rupani</span></h2>
           <p class="lead">Nevin is the founder of Exemplar Financial Services and a Licensed Financial Professional based in Dallas, Texas. She works with families and business owners to turn financial uncertainty into a clear, written plan.</p>
           <p class="muted">Her approach is simple: educate first, then recommend. Whether you are protecting a young family, preparing for a tax-free retirement or making sure your estate passes smoothly to the next generation, Nevin takes the time to understand your goals and match you with the right solutions from top-rated carriers.</p>
@@ -195,90 +172,69 @@
       </div>
     </section>
 
-    <!-- ============ SERVICES GRID ============ -->
-    <section class="block">
+    <!-- ============ LIFE STAGES ============ -->
+    <section class="block" id="stages">
       <div class="container">
         <div class="section-head split-head reveal">
-          <div>
-            <span class="eyebrow">Our Services</span>
-            <h2 class="h2">Solutions for every <span class="accent">stage of life</span></h2>
-          </div>
+          <h2 class="h2">Where is your family <span class="accent">right now?</span></h2>
           <a class="btn btn-ghost" href="services.html">View all services <svg><use href="#i-arrow"/></svg></a>
         </div>
-        <div class="grid-3">
-          <a class="card reveal" href="services.html#life-insurance">
-            <div class="icon-box"><svg><use href="#i-shield"/></svg></div>
-            <h3>Life Insurance Plans</h3>
-            <p>Coverage that fits your stage of life, from simple term protection to permanent policies that build cash value over time.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="card reveal d1" href="services.html#retirement">
-            <div class="icon-box"><svg><use href="#i-sun"/></svg></div>
-            <h3>Tax-Free Retirement</h3>
-            <p>Keep more of what you've saved with income strategies designed to limit taxes once you stop working.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="card reveal d2" href="services.html#annuities">
-            <div class="icon-box"><svg><use href="#i-coins"/></svg></div>
-            <h3>Annuities</h3>
-            <p>Turn savings into dependable lifetime income, with growth that isn't taxed until you withdraw it.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="card reveal" href="services.html#estate">
-            <div class="icon-box"><svg><use href="#i-scroll"/></svg></div>
-            <h3>Estate Planning, Will &amp; Trust</h3>
-            <p>Make sure your wishes are honored, avoid probate and protect the people you love.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="card reveal d1" href="services.html#legacy">
-            <div class="icon-box"><svg><use href="#i-tree"/></svg></div>
-            <h3>Tax-Free Legacy Transfer</h3>
-            <p>Pass wealth to the next generation efficiently, with fewer taxes and less paperwork.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="card reveal d2" href="services.html#college">
-            <div class="icon-box"><svg><use href="#i-cap"/></svg></div>
-            <h3>College Savings</h3>
-            <p>Start early and save smarter for your children's and grandchildren's education.</p>
-            <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
-          </a>
+        <div class="stage-tabs" role="tablist" aria-label="Stages of life"><button class="stage-tab" role="tab" id="tab-family" aria-controls="stage-family" aria-selected="true">Starting a family</button><button class="stage-tab" role="tab" id="tab-college" aria-controls="stage-college" aria-selected="false">Raising students</button><button class="stage-tab" role="tab" id="tab-retire" aria-controls="stage-retire" aria-selected="false">Nearing retirement</button><button class="stage-tab" role="tab" id="tab-legacy" aria-controls="stage-legacy" aria-selected="false">Leaving a legacy</button></div>
+        <div class="stage" role="tabpanel" id="stage-family" aria-labelledby="tab-family">
+          <img src="assets/img/scene-family.svg" alt="Illustration of a family holding hands outside their home" width="520" height="440">
+          <div class="stage-text">
+            <h3>Protect the people who count on you</h3>
+            <p>A new home and little ones change what you need. We help make sure your family could stay in their home and keep their plans, whatever happens.</p>
+            <ul><li><a href="services.html#life-insurance">Life insurance plans<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#living-benefits">Living benefits (disability)<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#estate">Will &amp; trust<svg><use href="#i-arrow"/></svg></a></li></ul>
+          </div>
+        </div>
+        <div class="stage" role="tabpanel" id="stage-college" aria-labelledby="tab-college">
+          <img src="assets/img/scene-college.svg" alt="Illustration of a graduate beside rising stacks of books" width="520" height="440">
+          <div class="stage-text">
+            <h3>Get ready for college, one step at a time</h3>
+            <p>Tuition is easier to face with an early start. We help you save for school without losing sight of your own future.</p>
+            <ul><li><a href="services.html#college">College savings<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#investment">Investment strategies<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#life-insurance">Life insurance plans<svg><use href="#i-arrow"/></svg></a></li></ul>
+          </div>
+        </div>
+        <div class="stage" role="tabpanel" id="stage-retire" aria-labelledby="tab-retire">
+          <img src="assets/img/scene-retire.svg" alt="Illustration of a retired couple watching the sunset from a bench" width="520" height="440">
+          <div class="stage-text">
+            <h3>Turn years of work into income you can count on</h3>
+            <p>The closer you get, the more a market drop can hurt. We look at ways to protect what you have saved and limit taxes on what you withdraw.</p>
+            <ul><li><a href="services.html#ira">Protect your IRA / 401(k)<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#retirement">Tax-free retirement planning<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#annuities">Annuities<svg><use href="#i-arrow"/></svg></a></li></ul>
+          </div>
+        </div>
+        <div class="stage" role="tabpanel" id="stage-legacy" aria-labelledby="tab-legacy">
+          <img src="assets/img/scene-legacy.svg" alt="Illustration of three generations gathered around a large tree" width="520" height="440">
+          <div class="stage-text">
+            <h3>Pass on what you have built</h3>
+            <p>Decide who receives what, and make it simpler for the people you love. We help you put your wishes in writing and plan for taxes.</p>
+            <ul><li><a href="services.html#estate">Estate planning, will &amp; trust<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#legacy">Tax-free legacy transfer<svg><use href="#i-arrow"/></svg></a></li><li><a href="services.html#life-insurance">Life insurance plans<svg><use href="#i-arrow"/></svg></a></li></ul>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============ PROCESS ============ -->
-    <section class="block alt">
+    <section class="climb">
       <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Working together</span>
+        <div class="section-head reveal">
           <h2 class="h2">A clear path from <span class="accent">questions to confidence</span></h2>
         </div>
-        <div class="grid-3 steps">
-          <div class="card step reveal">
-            <div class="no">1</div>
-            <h3 class="h3">Discover</h3>
-            <p>We start by learning about your family, your goals and what keeps you up at night.</p>
-          </div>
-          <div class="card step reveal d1">
-            <div class="no">2</div>
-            <h3 class="h3">Design</h3>
-            <p>We compare options across leading carriers and design a plan that fits your family and budget.</p>
-          </div>
-          <div class="card step reveal d2">
-            <div class="no">3</div>
-            <h3 class="h3">Deliver &amp; review</h3>
-            <p>We put your plan in place and review it with you as life changes, so you stay on track.</p>
-          </div>
-        </div>
+        <ol class="bars-steps">
+          <li class="reveal"><h3>Discover</h3><p>We start by learning about your family, your goals and what keeps you up at night.</p></li>
+          <li class="reveal d1"><h3>Design</h3><p>We compare options across leading carriers and design a plan that fits your family and budget.</p></li>
+          <li class="reveal d2"><h3>Deliver &amp; review</h3><p>We put your plan in place and review it with you as life changes, so you stay on track.</p></li>
+        </ol>
       </div>
     </section>
 
     <!-- ============ FAQ ============ -->
-    <section class="block alt">
-      <div class="narrow">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Questions families ask</span>
-          <h2 class="h2">Straight answers</h2>
+    <section class="block">
+      <div class="container faq-split">
+        <div class="reveal">
+          <h2 class="h2">Questions families ask</h2>
+          <img class="faq-art" src="assets/img/scene-workshop.svg" alt="Illustration of an advisor explaining a rising chart to a group" width="520" height="440">
         </div>
         <div class="faq reveal">
           <details>
@@ -306,15 +262,15 @@
     </section>
 
     <!-- ============ FINAL CTA ============ -->
-    <section class="block">
+    <section class="closing">
+      <img class="skyline" src="assets/img/skyline-wide.svg" alt="">
       <div class="container cta-final">
         <div class="reveal">
-          <span class="eyebrow">Get started today</span>
           <h2 class="h2" style="margin:16px 0 18px">Let's build a plan that leaves <span class="accent">no family behind.</span></h2>
           <p class="lead" style="margin-bottom:32px">Book your free consultation, or scan the code to save Nevin's contact straight to your phone.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="contact.html#form"><svg><use href="#i-calendar"/></svg>Book Free Consultation</a>
-            <a class="btn btn-ghost" href="tel:+14697668547"><svg><use href="#i-phone"/></svg>(469) 766-8547</a>
+            <a class="btn btn-sun" href="contact.html#form"><svg><use href="#i-calendar"/></svg>Book Free Consultation</a>
+            <a class="btn btn-line" href="tel:+14697668547"><svg><use href="#i-phone"/></svg>(469) 766-8547</a>
           </div>
         </div>
         <div class="qr-card reveal d2">
@@ -367,6 +323,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=2"></script>
 </body>
 </html>

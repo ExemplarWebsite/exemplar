@@ -76,6 +76,25 @@
   window.addEventListener('hashchange', catchUp);
   catchUp();
 
+  // ---------- Life stage tabs (all panels show if scripts are off) ----------
+  const tabs = [...document.querySelectorAll('.stage-tab')];
+  const pick = tab => tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', on);
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      pick(next); next.focus();
+    });
+  });
+  if (tabs.length) pick(tabs[0]);
+
   // ---------- Marquee: duplicate track for a seamless loop ----------
   document.querySelectorAll('.marquee-track').forEach(t => { t.innerHTML += t.innerHTML; });
 
